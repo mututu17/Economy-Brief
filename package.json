@@ -1,0 +1,36 @@
+{
+  "name": "economy-brief",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:news": "tsx scripts/test-news.ts",
+    "test:ai": "tsx scripts/test-ai.ts",
+    "test:email": "tsx scripts/test-email.ts",
+    "scheduler": "node scripts/scheduler.mjs",
+    "cron:once": "node scripts/scheduler.mjs --once"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "lucide-react": "^1.84.0",
+    "next": "^16.4.6",
+    "nodemailer": "^10.6.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

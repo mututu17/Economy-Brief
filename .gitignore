@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# env (API 키, SMTP 인증 정보)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# 로컬 데이터 (이메일 주소, 발송 기록, AI 캐시 등 개인정보 포함)
+data/
+
+# misc
+.DS_Store
+*.log
